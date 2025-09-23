@@ -1,4 +1,4 @@
-CREATE TABLE EMP_TABLE (
+CREATE OR REPLACE  TABLE EMP_TABLE (
     emp_id INT PRIMARY KEY,
     first_name VARCHAR(50),
     last_name VARCHAR(50),
@@ -9,4 +9,5 @@ CREATE TABLE EMP_TABLE (
     department VARCHAR(50),
     salary FLOAT
 );
+
 
